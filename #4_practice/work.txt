@@ -1,0 +1,46 @@
+🔹 Задача 1 — Generic функция поиска
+Напишите generic функцию:
+func Contains[T comparable](items []T, value T) bool
+📌 Пример:
+Contains([]int{1,2,3}, 2) // true
+
+Contains([]string{"go", "java"}, "python") // false
+
+
+
+🔹 Задача 2 — Generic Min
+Напишите generic функцию:
+func Min[T ???](a, b T) T
+Функция должна возвращать минимальное значение.
+📌 Пример:
+Min(10, 5) // 5
+
+Min(3.2, 7.1) // 3.2
+
+## 🔹 Задача 7 — Проверка доступа по ролям
+
+Создайте структуру:
+
+type User struct {
+  Name   string
+  Role   string
+  Active bool
+}
+
+Напишите функцию:
+
+func CanAccess(user User, requiredRole string) error
+
+📌 Условие:
+
+* если пользователь неактивен — вернуть ошибку
+* если роль пользователя не совпадает с requiredRole — вернуть ошибку
+* если всё нормально — вернуть nil
+
+Пример ролей:
+
+* "admin"
+* "manager"
+* "user"
+
+---
